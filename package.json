@@ -1,0 +1,13 @@
+{
+  "name": "family-pie-contest",
+  "version": "1.0.3",
+  "private": true,
+  "description": "Family pie contest voting",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
